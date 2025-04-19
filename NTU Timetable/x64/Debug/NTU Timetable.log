@@ -1,0 +1,3 @@
+﻿  Student.cpp
+C:\Users\adeye\source\repos\NTU Timetable\NTU Timetable\Student.cpp(39,22): warning C4566: character represented by universal-character-name '\u274C' cannot be represented in the current code page (1252)
+  NTU Timetable.vcxproj -> C:\Users\adeye\source\repos\NTU Timetable\x64\Debug\NTU Timetable.exe
